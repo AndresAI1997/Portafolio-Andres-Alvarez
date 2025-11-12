@@ -1,0 +1,74 @@
+/* Habilidades: mismo formato compacto que Hobbies */
+.skills { width: 60%; margin: 0; margin-left: 24px; text-align: left; }
+.skills h2 { text-align: left; margin-bottom: 6px; }
+
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 8px 0; }
+.skills .box { padding: 12px; }
+.skills .box h3 { margin-top: 0; font-size: .95rem; }
+.skills .box p { margin: 6px 0 0; font-size: .85rem; }
+.skills .box ul { margin: 6px 0 0 18px; }
+.skills .box li { margin: 4px 0; font-size: .85rem; }
+.skills.section { padding: 24px 20px; }
+
+/* Fondo y legibilidad para tarjeta "Habilidades Técnicas" */
+.skill.tech {
+  position: relative;
+  background-image: url('./media/habilidades tecnicas.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.skill.tech::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(180deg, rgba(13,17,23,0.20) 0%, rgba(13,17,23,0.65) 100%);
+}
+.skill.tech h3, .skill.tech p, .skill.tech li { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.skill.tech h3 { display: inline-block; background: rgba(22,27,34,0.55); padding: 6px 8px; border-radius: 8px; font-weight: 800; }
+.skill.tech ul { list-style: disc; margin: 8px 0 0 18px; padding: 6px 8px; background: rgba(22,27,34,0.45); border-radius: 8px; }
+.skill.tech li { margin: 4px 0; }
+
+/* Fondo y legibilidad para tarjeta "Habilidades Personales" */
+.skill.soft {
+  position: relative;
+  background-image: url('./media/habilidades sociales.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.skill.soft::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(180deg, rgba(13,17,23,0.20) 0%, rgba(13,17,23,0.65) 100%);
+}
+.skill.soft h3, .skill.soft p, .skill.soft li { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.skill.soft h3 { display: inline-block; background: rgba(22,27,34,0.55); padding: 6px 8px; border-radius: 8px; font-weight: 800; }
+.skill.soft ul { list-style: disc; margin: 8px 0 0 18px; padding: 6px 8px; background: rgba(22,27,34,0.45); border-radius: 8px; }
+.skill.soft li { margin: 4px 0; }
+
+/* Fondo y legibilidad para tarjeta "Habilidades Analíticas" */
+.skill.analytics {
+  position: relative;
+  background-image: url('./media/analiticas.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.skill.analytics::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(180deg, rgba(13,17,23,0.20) 0%, rgba(13,17,23,0.65) 100%);
+}
+.skill.analytics h3, .skill.analytics p, .skill.analytics li { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.skill.analytics h3 { display: inline-block; background: rgba(22,27,34,0.55); padding: 6px 8px; border-radius: 8px; font-weight: 800; }
+.skill.analytics ul { list-style: disc; margin: 8px 0 0 18px; padding: 6px 8px; background: rgba(22,27,34,0.45); border-radius: 8px; }
+.skill.analytics li { margin: 4px 0; }
+
+@media (max-width: 900px) {
+  .skills { width: 80%; margin-left: 16px; }
+}
+
+@media (max-width: 640px) {
+  .skills { width: 100%; margin-left: 0; }
+  .skills.section { padding: 20px 16px; }
+}

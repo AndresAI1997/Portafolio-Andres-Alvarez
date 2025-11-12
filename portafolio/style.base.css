@@ -1,0 +1,33 @@
+:root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #c9d1d9;
+    --muted: #8b949e;
+    --link: #58a6ff;
+    --accent: #238636; /* GitHub green */
+}
+
+/* Global sizing and overflow control */
+html { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: inherit; }
+html, body { overflow-x: hidden; }
+img, video { max-width: 100%; height: auto; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+}
+
+.section { padding: 60px 20px; text-align: center; }
+
+h1, h2, h3 { color: var(--text); }
+p { color: var(--muted); }
+
+a { color: var(--link); }
+a:visited { color: var(--link); }
+a:focus { outline: 2px solid var(--link); outline-offset: 2px; }
+
