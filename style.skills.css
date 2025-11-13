@@ -3,7 +3,8 @@
 .skills h2 { text-align: left; margin-bottom: 6px; }
 
 .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 8px 0; }
-.skills .box { padding: 12px; }
+.skills .box { padding: 12px; transition: transform .3s ease, box-shadow .3s ease; box-shadow: 0 6px 16px rgba(0,0,0,0.18); }
+.skills .box:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(0,0,0,0.3); }
 .skills .box h3 { margin-top: 0; font-size: .95rem; }
 .skills .box p { margin: 6px 0 0; font-size: .85rem; }
 .skills .box ul { margin: 6px 0 0 18px; }
@@ -63,6 +64,23 @@
 .skill.analytics h3 { display: inline-block; background: rgba(22,27,34,0.55); padding: 6px 8px; border-radius: 8px; font-weight: 800; }
 .skill.analytics ul { list-style: disc; margin: 8px 0 0 18px; padding: 6px 8px; background: rgba(22,27,34,0.45); border-radius: 8px; }
 .skill.analytics li { margin: 4px 0; }
+
+.skill.languages {
+  position: relative;
+  background-image: url('./media/idiomas.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.skill.languages::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(135deg, rgba(13,17,23,0.2) 0%, rgba(13,17,23,0.75) 100%);
+}
+.skill.languages h3, .skill.languages p, .skill.languages li { position: relative; z-index: 1; color: #f5f5f5; text-shadow: 0 1px 2px rgba(0,0,0,0.4); }
+.skill.languages h3 { display: inline-block; background: rgba(22,27,34,0.35); padding: 6px 8px; border-radius: 8px; font-weight: 800; }
+.skill.languages ul { list-style: disc; margin: 8px 0 0 18px; padding: 6px 8px; background: rgba(22,27,34,0.35); border-radius: 8px; }
+.skill.languages li { margin: 4px 0; }
 
 @media (max-width: 900px) {
   .skills { width: 80%; margin-left: 16px; }
