@@ -1,0 +1,27 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor settings
+.vscode/
+.idea/
+.history/
+
+# Logs and temp
+*.log
+*.tmp
+tmp/
+temp/
+
+# Build artifacts (if added later)
+dist/
+build/
+
+# Node (in case of future tooling)
+node_modules/
+
+# Env files (if used in future)
+.env
+.env.*
+
