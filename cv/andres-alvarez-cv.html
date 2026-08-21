@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Andrés Álvarez</title>
+    <style>
+      /* ============================================================
+         CV optimizado para ATS / filtros de IA:
+         - Una sola columna (orden de lectura correcto)
+         - Texto real seleccionable (NO imágenes)
+         - Fuentes estándar, negro sobre blanco
+         - Encabezados de sección estándar
+         Para exportar: abrir en el navegador -> Ctrl + P -> Guardar como PDF
+         ============================================================ */
+      @page {
+        size: A4;
+        margin: 11mm 14mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, Calibri, Helvetica, sans-serif;
+        color: #1a1a1a;
+        font-size: 9.5pt;
+        line-height: 1.28;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 24px;
+        background: #fff;
+      }
+      header {
+        border-bottom: 2px solid #1a1a1a;
+        padding-bottom: 8px;
+        margin-bottom: 10px;
+      }
+      h1 {
+        font-size: 22pt;
+        margin: 0 0 2px;
+        letter-spacing: 0.5px;
+      }
+      .role {
+        font-size: 11pt;
+        font-weight: bold;
+        color: #333;
+        margin: 0 0 8px;
+      }
+      .contact {
+        font-size: 9.5pt;
+        color: #222;
+      }
+      .contact span {
+        white-space: nowrap;
+      }
+      .contact .sep {
+        color: #999;
+        margin: 0 6px;
+      }
+      h2 {
+        font-size: 10.5pt;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 1px solid #bbb;
+        padding-bottom: 2px;
+        margin: 8px 0 4px;
+      }
+      p {
+        margin: 0 0 5px;
+      }
+      ul {
+        margin: 3px 0 6px;
+        padding-left: 18px;
+      }
+      li {
+        margin: 1.5px 0;
+      }
+      .entry {
+        margin-bottom: 5px;
+      }
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .entry-title {
+        font-weight: bold;
+      }
+      .entry-org {
+        font-style: italic;
+        color: #333;
+      }
+      .entry-date {
+        white-space: nowrap;
+        color: #555;
+        font-size: 9.5pt;
+      }
+      .skills-line {
+        margin: 0 0 4px;
+      }
+      .skills-line strong {
+        display: inline-block;
+        min-width: 118px;
+      }
+      a {
+        color: #1a1a1a;
+        text-decoration: none;
+      }
+      .print-hint {
+        background: #fff8e1;
+        border: 1px solid #f0c000;
+        border-radius: 6px;
+        padding: 8px 12px;
+        font-size: 9pt;
+        margin-bottom: 16px;
+      }
+      @media print {
+        body {
+          padding: 0;
+          max-width: none;
+        }
+        .print-hint {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="print-hint">
+      💡 Para guardar como PDF: <strong>Ctrl + P</strong> → Destino
+      <strong>“Guardar como PDF”</strong> → Márgenes “Predeterminados” → Guardar.
+      (Este recuadro no aparece en el PDF.)
+    </div>
+
+    <header>
+      <h1>Andrés Álvarez</h1>
+      <p class="role">Desarrollador de Software en Formación · Java · SQL · Desarrollo Web</p>
+      <div class="contact">
+        <span>Tandil, Buenos Aires, Argentina</span>
+        <span class="sep">|</span>
+        <span>+54 223 546 7038</span>
+        <span class="sep">|</span>
+        <span>andres.alvarez.2014.aa@gmail.com</span>
+        <br />
+        <span>linkedin.com/in/andres-alvarez-933409219</span>
+        <span class="sep">|</span>
+        <span>github.com/AndresAI1997</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Perfil Profesional</h2>
+      <p>
+        Estudiante avanzado de la Tecnicatura Universitaria en Desarrollo de
+        Aplicaciones (TUDAI) con conocimientos en Java, JavaScript, Python y SQL, y
+        experiencia construyendo aplicaciones web y análisis de datos. Certificado en
+        Google Data Analytics. Busco un rol junior de desarrollo o análisis de datos
+        para aplicar mis conocimientos en proyectos reales y crecer en equipo.
+      </p>
+    </section>
+
+    <section>
+      <h2>Competencias Técnicas</h2>
+      <p class="skills-line">
+        <strong>Lenguajes:</strong> Java, JavaScript, Python, SQL
+      </p>
+      <p class="skills-line">
+        <strong>Web:</strong> React, Node.js, HTML, CSS
+      </p>
+      <p class="skills-line">
+        <strong>Datos:</strong> MySQL, BigQuery, R, Tableau, Google Sheets
+      </p>
+      <p class="skills-line">
+        <strong>Herramientas:</strong> Git, GitHub, Linux
+      </p>
+      <p class="skills-line">
+        <strong>Conceptos:</strong> Programación Orientada a Objetos (POO),
+        análisis y visualización de datos, bases de datos relacionales, ETL
+      </p>
+    </section>
+
+    <section>
+      <h2>Experiencia Laboral</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Asistente Técnico — Soporte Remoto</span>
+          <span class="entry-date">2020 – 2026</span>
+        </div>
+        <div class="entry-org">Servicios de Internet y TV</div>
+        <ul>
+          <li>
+            Gestioné soporte técnico remoto para hasta 4 clientes en simultáneo,
+            resolviendo cerca de 25 incidencias en tiempo real por día en los
+            picos de demanda.
+          </li>
+          <li>
+            Resolví fallas y gestioné incidentes hasta su cierre, priorizando
+            según la urgencia y el volumen de cada cliente.
+          </li>
+          <li>
+            Monitoreé código PHP y consulté bases de datos para diagnosticar
+            problemas de servicio.
+          </li>
+          <li>
+            Coordiné con técnicos en campo la activación de servicios y el
+            seguimiento de casos.
+          </li>
+          <li>
+            Trabajé en equipo y tomé decisiones bajo presión para mantener la
+            continuidad del servicio.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Proyectos Destacados</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Kiosko Digital Inteligente — Full Stack</span>
+          <span class="entry-date">Node.js · React</span>
+        </div>
+        <ul>
+          <li>
+            Desarrollé una API en Node.js y una interfaz responsiva en React para
+            automatizar la venta de artículos en entornos educativos.
+          </li>
+          <li>
+            Implementé autenticación de vendedores y un panel de administración de
+            stock y precios.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Portafolio Personal — React</span>
+          <span class="entry-date">React · Vite</span>
+        </div>
+        <ul>
+          <li>
+            Construí mi sitio personal con React y Vite, con arquitectura por
+            componentes y contenido data-driven.
+          </li>
+          <li>
+            Optimicé el SEO con datos estructurados (schema.org) y desplegué el
+            sitio en GitHub Pages.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Sistema de Gestión de Turnos — Java + MySQL</span>
+          <span class="entry-date">Java · MySQL · POO</span>
+        </div>
+        <ul>
+          <li>
+            Desarrollé un sistema con manejo de usuarios y roles sobre una base de
+            datos MySQL, aplicando diseño orientado a objetos.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Análisis de Bicicletas Compartidas — Data Analytics</span>
+          <span class="entry-date">SQL · R · Tableau</span>
+        </div>
+        <ul>
+          <li>
+            Limpié y transformé un dataset de viajes usando SQL (BigQuery) y R.
+          </li>
+          <li>
+            Realicé análisis exploratorio para identificar patrones de uso entre
+            usuarios "member" y "casual", y construí un dashboard en Tableau con
+            métricas comparativas para respaldar recomendaciones de negocio.
+          </li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section>
+      <h2>Formación</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">
+            Tecnicatura Universitaria en Desarrollo de Aplicaciones (TUDAI)
+          </span>
+          <span class="entry-date">2021 – Presente</span>
+        </div>
+        <div class="entry-org">UNICEN — Facultad de Ciencias Exactas, Tandil</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certificaciones</h2>
+      <ul>
+        <li>
+          <strong>Google Data Analytics Professional Certificate</strong> —
+          Coursera (~120 h): SQL, BigQuery, R, Tableau y presentación de reportes.
+        </li>
+        <li>
+          <strong>Conectar Empleo</strong> — Fundación Telefónica Movistar (~100 h):
+          HTML + CSS, Java Estándar, Big Data e Introducción al Diseño de
+          Videojuegos.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <p>Español (nativo) · Inglés (intermedio) · Portugués (básico)</p>
+    </section>
+  </body>
+</html>

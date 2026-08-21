@@ -21,7 +21,19 @@ build/
 # Node (in case of future tooling)
 node_modules/
 
-# Env files (if used in future)
+# Env files: los secretos quedan fuera, pero la plantilla sí se versiona
 .env
 .env.*
+!.env.example
 
+.gstack/
+
+# Artefactos incrementales de tsc: se regeneran en cada build
+*.tsbuildinfo
+
+# El sitio estático original se conserva como referencia, pero sólo su código.
+# Las imágenes sin optimizar pesan 90 MB y ya están en el historial (6e8ab2f),
+# así que volver a versionarlas triplicaría el repositorio sin agregar nada.
+legacy/media/
+legacy/portafolio-copia/
+legacy/*.png

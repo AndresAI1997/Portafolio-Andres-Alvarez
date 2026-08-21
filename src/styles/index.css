@@ -1,0 +1,7 @@
+/* Punto de entrada de estilos. El orden importa: tokens primero (definen las
+   variables), luego reset, componentes reutilizables y por último secciones. */
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
+@import './layout.css';
+@import './sections.css';

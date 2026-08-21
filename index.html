@@ -1,33 +1,130 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio - Andr&eacute;s &Aacute;lvarez</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <!-- HEADER -->
-    <header id="site-header"></header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/webp" href="./media/kiosko.webp" />
+    <meta name="theme-color" content="#0f172a" />
 
+    <!--
+      Aplica el tema guardado antes de que React monte. Si esperáramos al primer
+      render, quien tiene el modo claro vería un destello oscuro al cargar.
+    -->
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('portafolio:theme')
+          var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches
+          var theme =
+            stored === 'light' || stored === 'dark' ? stored : prefersLight ? 'light' : 'dark'
+          document.documentElement.dataset.theme = theme
+          if (theme === 'light') {
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f8fafc')
+          }
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
 
+    <title>Andrés Álvarez — Desarrollador full stack y analista de datos</title>
+    <meta
+      name="description"
+      content="Portafolio de Andrés Álvarez: desarrollador full stack (Java, TypeScript, React, Node.js, SQL) y analista de datos. Proyectos de desarrollo web, Java y ciencia de datos."
+    />
+    <meta name="author" content="Andrés Álvarez" />
+    <link rel="canonical" href="https://andresai1997.github.io/Portafolio-Andres-Alvarez/" />
 
-    <!-- Contenedor para cargar la sección Sobre mí -->
-    <section id="sobre-mi"></section>
+    <!-- Open Graph / Twitter: cómo se ve el enlace al compartirlo -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Portafolio de Andrés Álvarez" />
+    <meta
+      property="og:title"
+      content="Andrés Álvarez — Desarrollador full stack y analista de datos"
+    />
+    <meta
+      property="og:description"
+      content="Proyectos en Java, React, Node.js y ciencia de datos. Portafolio construido con React, TypeScript y una API propia en Express."
+    />
+    <meta property="og:url" content="https://andresai1997.github.io/Portafolio-Andres-Alvarez/" />
+    <meta
+      property="og:image"
+      content="https://andresai1997.github.io/Portafolio-Andres-Alvarez/media/retrato.webp"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Andrés Álvarez — Desarrollador full stack y analista de datos"
+    />
+    <meta
+      name="twitter:description"
+      content="Proyectos en Java, React, Node.js y ciencia de datos."
+    />
+    <meta
+      name="twitter:image"
+      content="https://andresai1997.github.io/Portafolio-Andres-Alvarez/media/retrato.webp"
+    />
 
-    <!-- Contenedor para cargar Hobbies -->
-    <section id="hobbies"></section>
+    <!-- Datos estructurados para buscadores y asistentes -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Andrés Álvarez",
+        "jobTitle": "Desarrollador full stack y analista de datos",
+        "description": "Desarrollador full stack y analista de datos con conocimientos en Java, TypeScript, React, Node.js, Python y SQL.",
+        "url": "https://andresai1997.github.io/Portafolio-Andres-Alvarez/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Tandil",
+          "addressRegion": "Buenos Aires",
+          "addressCountry": "AR"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "UNICEN — Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI)"
+        },
+        "knowsAbout": [
+          "Java",
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "SQL",
+          "MySQL",
+          "BigQuery",
+          "React",
+          "Node.js",
+          "Express",
+          "Git",
+          "Tableau",
+          "Análisis de datos",
+          "Ciencia de datos",
+          "Desarrollo web"
+        ],
+        "knowsLanguage": ["es", "en"],
+        "sameAs": [
+          "https://github.com/AndresAI1997",
+          "https://linkedin.com/in/andres-alvarez-933409219"
+        ]
+      }
+    </script>
 
-    <!-- Contenedor para cargar Habilidades -->
-    <section id="habilidades"></section>
-<!-- Contenedor para cargar proyectos -->
-    <section id="proyectos"></section>
-<!-- FOOTER -->
-    <footer id="site-footer"></footer>
-    <script defer src="main.js"></script>
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: sans-serif">
+        Este portafolio necesita JavaScript para funcionar. También podés escribirme a
+        <a href="https://linkedin.com/in/andres-alvarez-933409219">LinkedIn</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
-
-
-
-

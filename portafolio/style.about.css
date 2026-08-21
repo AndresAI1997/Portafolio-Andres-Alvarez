@@ -1,8 +1,0 @@
-/* Sobre mí (split 50/50 como hero) */
-.about { display: flex; align-items: center; justify-content: space-between; gap: 24px; text-align: left; }
-.about-text { width: 50%; margin-left: 24px; }
-.about-media { width: 50%; min-height: 200px; display: flex; justify-content: center; }
-.about-media .about-image { width: 60%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,0.25); transform: translateX(4px); }
-.about h2 { font-size: 2rem; margin: 0 0 10px; }
-.about p { font-size: 1rem; color: var(--muted); }
-

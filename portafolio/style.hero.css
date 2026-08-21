@@ -1,7 +1,0 @@
-/* Hero (bienvenida) - actualmente no usado, conservado por si se reactiva */
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 24px; text-align: left; }
-.hero-text { width: 50%; }
-.hero-media { width: 50%; min-height: 200px; }
-.hero h2 { font-size: 2.25rem; margin: 0 0 10px; }
-.hero p { font-size: 1rem; }
-
