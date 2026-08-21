@@ -12,7 +12,14 @@ import { asset } from '@/lib/assets'
 import { contact, profile } from '@shared/content/site'
 
 /** Secciones navegables de la portada, en orden de aparición. */
-const SECTION_IDS = ['sobre-mi', 'proyectos', 'habilidades', 'actividad', 'contacto'] as const
+const SECTION_IDS = [
+  'sobre-mi',
+  'proyectos',
+  'habilidades',
+  'experiencia',
+  'actividad',
+  'contacto',
+] as const
 
 export function Header() {
   const { t } = useI18n()
@@ -25,6 +32,7 @@ export function Header() {
     { id: 'sobre-mi', label: t.nav.about },
     { id: 'proyectos', label: t.nav.projects },
     { id: 'habilidades', label: t.nav.skills },
+    { id: 'experiencia', label: t.nav.experience },
     { id: 'actividad', label: t.nav.activity },
     { id: 'contacto', label: t.nav.contact },
   ] as const

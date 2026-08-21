@@ -45,6 +45,7 @@ export function CommandPalette() {
         ['sobre-mi', t.nav.about],
         ['proyectos', t.nav.projects],
         ['habilidades', t.nav.skills],
+        ['experiencia', t.nav.experience],
         ['actividad', t.nav.activity],
         ['contacto', t.nav.contact],
       ] as const

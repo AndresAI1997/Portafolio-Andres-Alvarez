@@ -1,4 +1,4 @@
-import { BarChart3, Globe, LayoutGrid, Server } from 'lucide-react'
+import { BarChart3, Bot, Globe, LayoutGrid, Server } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 import { useI18n } from '@/context/i18n'
@@ -11,6 +11,7 @@ const ICONS: Record<string, LucideIcon> = {
   layout: LayoutGrid,
   chart: BarChart3,
   globe: Globe,
+  bot: Bot,
 }
 
 export function Skills() {

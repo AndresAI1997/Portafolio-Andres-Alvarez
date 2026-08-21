@@ -111,7 +111,7 @@ export function Contact() {
     >
       <div className="section__header">
         <h2 id="titulo-contacto" className="section__title">
-          <span className="section__marker">06.</span> {t.contact.title}
+          <span className="section__marker">07.</span> {t.contact.title}
         </h2>
         <p className="section__subtitle">{t.contact.subtitle}</p>
       </div>

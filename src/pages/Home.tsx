@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 
 import { About } from '@/components/sections/About'
 import { Contact } from '@/components/sections/Contact'
+import { Experience } from '@/components/sections/Experience'
 import { GithubActivity } from '@/components/sections/GithubActivity'
 import { Hero } from '@/components/sections/Hero'
 import { Hobbies } from '@/components/sections/Hobbies'
@@ -52,6 +53,7 @@ export default function Home() {
         <Projects />
       </ErrorBoundary>
       <Skills />
+      <Experience />
       <ErrorBoundary>
         <GithubActivity />
       </ErrorBoundary>

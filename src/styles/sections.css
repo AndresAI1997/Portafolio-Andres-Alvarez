@@ -800,3 +800,129 @@
     margin-left: 0;
   }
 }
+
+/* Experiencia: línea de tiempo vertical con el hito marcado a la izquierda. */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--duration-base) ease;
+}
+
+.timeline__item:hover {
+  border-color: var(--border-strong);
+}
+
+.timeline__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--accent-soft);
+  border-radius: var(--radius-md);
+  color: var(--accent-text);
+}
+
+.timeline__role {
+  font-size: var(--text-base);
+}
+
+.timeline__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.timeline__period {
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+}
+
+.timeline__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.timeline__list li {
+  position: relative;
+  padding-left: var(--space-4);
+}
+
+.timeline__list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent-text);
+}
+
+.experience__heading {
+  margin: var(--space-6) 0 var(--space-4);
+  font-size: var(--text-lg);
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-4);
+}
+
+.cert-card {
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.cert-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: var(--space-3);
+  background: var(--accent-soft);
+  border-radius: var(--radius-md);
+  color: var(--accent-text);
+}
+
+.cert-card__title {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-base);
+}
+
+.cert-card__issuer {
+  margin-bottom: var(--space-2);
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.cert-card__topics {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+/* En pantallas chicas el icono se apila arriba: 40px de columna fija dejaban
+   el texto en una franja demasiado angosta para leerse. */
+@media (max-width: 480px) {
+  .timeline__item {
+    grid-template-columns: 1fr;
+  }
+}

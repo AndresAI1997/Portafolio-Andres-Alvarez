@@ -65,7 +65,7 @@ export function GithubActivity() {
     >
       <div className="section__header">
         <h2 id="titulo-actividad" className="section__title">
-          <span className="section__marker">04.</span> {t.activity.title}
+          <span className="section__marker">05.</span> {t.activity.title}
         </h2>
         <p className="section__subtitle">{t.activity.subtitle}</p>
       </div>

@@ -68,6 +68,24 @@ export interface TechSkill {
   category: 'lenguaje' | 'frontend' | 'backend' | 'datos' | 'herramientas'
 }
 
+export interface Experience {
+  id: string
+  role: Localized<string>
+  org: Localized<string>
+  /** Texto libre y no fechas: un rango como "2020 – 2026" no necesita parseo. */
+  period: string
+  highlights: Localized<string[]>
+}
+
+export interface Certification {
+  id: string
+  name: Localized<string>
+  issuer: string
+  /** Carga horaria declarada por quien emite el certificado. */
+  hours: number
+  topics: Localized<string>
+}
+
 /* ------------------------------------------------------------------ *
  * Contrato de la API
  * ------------------------------------------------------------------ */

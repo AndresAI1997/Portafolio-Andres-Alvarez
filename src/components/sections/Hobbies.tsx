@@ -34,7 +34,7 @@ export function Hobbies() {
     >
       <div className="section__header">
         <h2 id="titulo-intereses" className="section__title">
-          <span className="section__marker">05.</span> {t.hobbies.title}
+          <span className="section__marker">06.</span> {t.hobbies.title}
         </h2>
         <p className="section__subtitle">{t.hobbies.subtitle}</p>
       </div>

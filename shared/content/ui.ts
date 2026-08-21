@@ -11,6 +11,7 @@ const es = {
     projects: 'Proyectos',
     about: 'Sobre mí',
     skills: 'Habilidades',
+    experience: 'Experiencia',
     contact: 'Contacto',
     activity: 'Actividad',
     skipToContent: 'Saltar al contenido principal',
@@ -61,6 +62,12 @@ const es = {
   skills: {
     title: 'Habilidades',
     subtitle: 'Lo que sé hacer, agrupado por área.',
+  },
+  experience: {
+    title: 'Experiencia',
+    subtitle: 'Trabajo y formación certificada fuera de la facultad.',
+    certifications: 'Certificaciones',
+    hours: (n: number) => `${n} h`,
   },
   hobbies: {
     title: 'Intereses',
@@ -139,6 +146,7 @@ const en: Dictionary = {
     projects: 'Projects',
     about: 'About',
     skills: 'Skills',
+    experience: 'Experience',
     contact: 'Contact',
     activity: 'Activity',
     skipToContent: 'Skip to main content',
@@ -189,6 +197,12 @@ const en: Dictionary = {
   skills: {
     title: 'Skills',
     subtitle: 'What I can do, grouped by area.',
+  },
+  experience: {
+    title: 'Experience',
+    subtitle: 'Work and certified training outside university.',
+    certifications: 'Certifications',
+    hours: (n: number) => `${n} h`,
   },
   hobbies: {
     title: 'Interests',
