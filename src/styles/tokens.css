@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Tokens de diseño
+   --------------------------------------------------------------------------
+   Un único lugar donde vive el color, el espaciado y la tipografía. Los
+   componentes nunca escriben un hex: piden un token semántico, y por eso
+   cambiar el tema es cambiar este archivo y nada más.
+   ========================================================================== */
+
+:root {
+  /* --- Tipografía --------------------------------------------------------- */
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', 'Cascadia Code', monospace;
+
+  /* Escala tipográfica fluida: el tamaño acompaña al ancho del viewport sin
+     necesidad de un media query por cada corte. */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.05rem, 0.98rem + 0.35vw, 1.2rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.2vw, 2rem);
+  --text-3xl: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+
+  /* --- Espaciado (escala de 4 px) ---------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* --- Formas y elevación ------------------------------------------------- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(2 6 23 / 0.2);
+  --shadow-md: 0 8px 24px rgb(2 6 23 / 0.25);
+  --shadow-lg: 0 20px 48px rgb(2 6 23 / 0.35);
+
+  /* --- Movimiento --------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 520ms;
+
+  --layout-max: 1180px;
+  --header-height: 64px;
+
+  /* --- Capas -------------------------------------------------------------- */
+  --z-header: 100;
+  --z-menu: 200;
+  --z-palette: 400;
+}
+
+/* --------------------------------------------------------------------------
+   Tema oscuro (por defecto). El sitio es "dark-first": el modo claro es una
+   variante deliberada, no un accidente.
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0f172a;
+  --bg-elevated: #131c31;
+  --surface: #1b2336;
+  --surface-hover: #232d43;
+  --border: #2c3852;
+  --border-strong: #475569;
+
+  --text: #e7edf6;
+  --text-muted: #9aa9bd;
+  --text-subtle: #7b8aa0;
+
+  --accent: #22c55e;
+  --accent-text: #4ade80;
+  --accent-contrast: #052e16;
+  --accent-soft: rgb(34 197 94 / 0.14);
+
+  --info: #60a5fa;
+  --info-soft: rgb(96 165 250 / 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgb(251 191 36 / 0.14);
+  --danger: #f87171;
+  --danger-soft: rgb(248 113 113 / 0.14);
+
+  --overlay: rgb(2 6 23 / 0.72);
+  --skeleton: linear-gradient(90deg, #1b2336 25%, #243049 37%, #1b2336 63%);
+}
+
+/* --------------------------------------------------------------------------
+   Tema claro. Los colores no son los oscuros invertidos: se eligieron de nuevo
+   para mantener el contraste de texto por encima de 4.5:1 en ambos modos.
+   -------------------------------------------------------------------------- */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f6f8fb;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-hover: #eef2f8;
+  --border: #dbe2ec;
+  --border-strong: #94a3b8;
+
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+
+  --accent: #16a34a;
+  --accent-text: #15803d;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgb(22 163 74 / 0.12);
+
+  --info: #1d4ed8;
+  --info-soft: rgb(29 78 216 / 0.1);
+  --warning: #b45309;
+  --warning-soft: rgb(180 83 9 / 0.12);
+  --danger: #b91c1c;
+  --danger-soft: rgb(185 28 28 / 0.1);
+
+  --overlay: rgb(15 23 42 / 0.4);
+  --skeleton: linear-gradient(90deg, #eef2f8 25%, #e2e8f0 37%, #eef2f8 63%);
+
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
+  --shadow-md: 0 8px 24px rgb(15 23 42 / 0.08);
+  --shadow-lg: 0 20px 48px rgb(15 23 42 / 0.12);
+}

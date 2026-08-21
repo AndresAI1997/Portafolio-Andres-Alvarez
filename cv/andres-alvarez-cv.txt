@@ -1,0 +1,77 @@
+ANDRÉS ÁLVAREZ
+Desarrollador de Software en Formación · Java · SQL · Desarrollo Web
+
+Tandil, Buenos Aires, Argentina | +54 223 546 7038 | andres.alvarez.2014.aa@gmail.com
+linkedin.com/in/andres-alvarez-933409219 | github.com/AndresAI1997
+
+
+PERFIL PROFESIONAL
+Estudiante avanzado de la Tecnicatura Universitaria en Desarrollo de Aplicaciones
+(TUDAI) con conocimientos en Java, JavaScript, Python y SQL, y experiencia
+construyendo aplicaciones web y análisis de datos. Certificado en Google Data
+Analytics. Busco un rol junior de desarrollo o análisis de datos donde aplicar
+mis conocimientos técnicos en proyectos reales y seguir creciendo dentro de un equipo.
+
+
+COMPETENCIAS TÉCNICAS
+Lenguajes: Java, JavaScript, Python, SQL
+Web: React, Node.js, HTML, CSS
+Datos: MySQL, BigQuery, R, Tableau, Google Sheets
+Herramientas: Git, GitHub, Linux
+Conceptos: Programación Orientada a Objetos (POO), análisis y visualización de
+datos, bases de datos relacionales, ETL
+
+
+EXPERIENCIA LABORAL
+
+Asistente Técnico — Soporte Remoto | Servicios de Internet y TV
+2020 – 2026
+- Gestioné soporte técnico remoto para hasta 4 clientes en simultáneo, resolviendo
+  cerca de 25 incidencias en tiempo real por día en los picos de demanda.
+- Resolví fallas y gestioné incidentes hasta su cierre, priorizando según la
+  urgencia y el volumen de cada cliente.
+- Monitoreé código PHP y consulté bases de datos para diagnosticar problemas de servicio.
+- Coordiné con técnicos en campo la activación de servicios y el seguimiento de casos.
+- Trabajé en equipo y tomé decisiones bajo presión para mantener la continuidad del servicio.
+
+
+PROYECTOS DESTACADOS
+
+Kiosko Digital Inteligente — Full Stack | Node.js, React
+- API en Node.js e interfaz responsiva en React para automatizar la venta de
+  artículos en entornos educativos.
+- Autenticación de vendedores y panel de administración de stock y precios.
+
+Portafolio Personal — React | React, Vite
+- Sitio personal con React y Vite, con arquitectura por componentes y contenido
+  data-driven.
+- SEO optimizado con datos estructurados (schema.org); desplegado en GitHub Pages.
+
+Sistema de Gestión de Turnos — Java + MySQL | Java, MySQL, POO
+- Sistema con manejo de usuarios y roles sobre una base de datos MySQL, aplicando
+  diseño orientado a objetos.
+
+Análisis de Bicicletas Compartidas — Data Analytics | SQL, R, Tableau
+- Limpieza y transformación de un dataset de viajes usando SQL (BigQuery) y R.
+- Análisis exploratorio para identificar patrones de uso entre usuarios "member"
+  y "casual", y dashboard en Tableau con métricas comparativas para respaldar
+  recomendaciones de negocio.
+
+Más proyectos en github.com/AndresAI1997
+
+
+FORMACIÓN
+
+Tecnicatura Universitaria en Desarrollo de Aplicaciones (TUDAI)
+UNICEN — Facultad de Ciencias Exactas, Tandil | 2021 – Presente
+
+
+CERTIFICACIONES
+- Google Data Analytics Professional Certificate — Coursera (~120 h): SQL,
+  BigQuery, R, Tableau y presentación de reportes.
+- Conectar Empleo — Fundación Telefónica Movistar (~100 h): HTML + CSS, Java
+  Estándar, Big Data e Introducción al Diseño de Videojuegos.
+
+
+IDIOMAS
+Español (nativo) · Inglés (intermedio) · Portugués (básico)

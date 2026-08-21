@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andresai1997.github.io/Portafolio-Andres-Alvarez/sitemap.xml
