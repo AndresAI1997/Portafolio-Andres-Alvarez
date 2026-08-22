@@ -134,7 +134,7 @@
 
     <header>
       <h1>Andrés Álvarez</h1>
-      <p class="role">Desarrollador de Software en Formación · Java · SQL · Desarrollo Web</p>
+      <p class="role">Desarrollador de Software en Formación · Java · PHP · SQL · Desarrollo Web</p>
       <div class="contact">
         <span>Tandil, Buenos Aires, Argentina</span>
         <span class="sep">|</span>
@@ -152,30 +152,37 @@
       <h2>Perfil Profesional</h2>
       <p>
         Estudiante avanzado de la Tecnicatura Universitaria en Desarrollo de
-        Aplicaciones (TUDAI) con conocimientos en Java, JavaScript, Python y SQL, y
-        experiencia construyendo aplicaciones web y análisis de datos. Certificado en
-        Google Data Analytics. Busco un rol junior de desarrollo o análisis de datos
-        para aplicar mis conocimientos en proyectos reales y crecer en equipo.
+        Aplicaciones (TUDAI) con conocimientos en Java, JavaScript, PHP, Python y SQL,
+        y experiencia construyendo aplicaciones web de punta a punta y análisis de
+        datos. Desarrollo y mantengo un sistema de gestión comercial en PHP sobre
+        Firebird, y trabajo con agentes de código como parte del flujo diario,
+        verificando cada cambio con tipos, lint y tests antes de integrarlo.
+        Certificado en Google Data Analytics. Busco un rol junior de desarrollo o
+        análisis de datos para aplicar mis conocimientos en proyectos reales y crecer
+        en equipo.
       </p>
     </section>
 
     <section>
       <h2>Competencias Técnicas</h2>
       <p class="skills-line">
-        <strong>Lenguajes:</strong> Java, JavaScript, Python, SQL
+        <strong>Lenguajes:</strong> Java, JavaScript, PHP, Python, SQL, TypeScript
+        (básico)
       </p>
       <p class="skills-line">
-        <strong>Web:</strong> React, Node.js, HTML, CSS
+        <strong>Web:</strong> React, Node.js, Express, HTML, CSS
       </p>
       <p class="skills-line">
-        <strong>Datos:</strong> MySQL, BigQuery, R, Tableau, Google Sheets
+        <strong>Datos:</strong> MySQL, Firebird, BigQuery, R, Tableau, Google Sheets
       </p>
       <p class="skills-line">
-        <strong>Herramientas:</strong> Git, GitHub, Linux
+        <strong>Herramientas:</strong> Git, GitHub, GitHub Actions, Vite, Vitest,
+        Linux, Claude Code
       </p>
       <p class="skills-line">
-        <strong>Conceptos:</strong> Programación Orientada a Objetos (POO),
-        análisis y visualización de datos, bases de datos relacionales, ETL
+        <strong>Conceptos:</strong> Programación Orientada a Objetos (POO), APIs REST,
+        análisis y visualización de datos, bases de datos relacionales, ETL,
+        desarrollo asistido por IA con verificación
       </p>
     </section>
 
@@ -218,6 +225,24 @@
 
       <div class="entry">
         <div class="entry-head">
+          <span class="entry-title">Sistema de Gestión Comercial — PHP + Firebird</span>
+          <span class="entry-date">PHP · Firebird · SQL</span>
+        </div>
+        <ul>
+          <li>
+            Desarrollo y mantengo una aplicación web en PHP sobre base Firebird:
+            gestión de socios y compradores, cálculo de precios y planes, e
+            ingresos de mercadería con traza de correcciones y anulaciones.
+          </li>
+          <li>
+            Uso consultas preparadas en todo el acceso a datos y separo la lógica
+            de negocio de la vista en una capa de librerías reutilizables.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
           <span class="entry-title">Kiosko Digital Inteligente — Full Stack</span>
           <span class="entry-date">Node.js · React</span>
         </div>
@@ -235,17 +260,23 @@
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Portafolio Personal — React</span>
-          <span class="entry-date">React · Vite</span>
+          <span class="entry-title">Portafolio Personal — Full Stack</span>
+          <span class="entry-date">React · TypeScript · Express</span>
         </div>
         <ul>
           <li>
-            Construí mi sitio personal con React y Vite, con arquitectura por
-            componentes y contenido data-driven.
+            Reescribí mi sitio estático como una SPA en React y TypeScript con una
+            API REST en Express: validación de entrada, límite de peticiones y
+            manejo de errores centralizado.
           </li>
           <li>
-            Optimicé el SEO con datos estructurados (schema.org) y desplegué el
-            sitio en GitHub Pages.
+            La lógica de filtrado vive en un módulo compartido que usan igual el
+            cliente y el servidor, con 53 tests automatizados y CI que valida
+            tipos, lint, formato y build en cada cambio.
+          </li>
+          <li>
+            Sitio en dos idiomas, accesible por teclado y optimizado para SEO con
+            datos estructurados (schema.org), desplegado en GitHub Pages.
           </li>
         </ul>
       </div>
