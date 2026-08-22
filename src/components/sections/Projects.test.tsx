@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import userEvent from '@testing-library/user-event'
 
 import { Projects } from './Projects'
+import { projects } from '@shared/content/projects'
 import { renderWithProviders, screen, waitFor, within } from '@/test/render'
 
 describe('<Projects />', () => {
@@ -89,7 +90,12 @@ describe('<Projects />', () => {
       'aria-pressed',
       'true',
     )
-    expect(screen.getAllByRole('article')).toHaveLength(3)
+    // El conteo sale del catálogo y no de un número fijo: lo que este test
+    // verifica es que el filtro se lee de la URL, no cuántos proyectos hay en
+    // cada categoría. Con un 3 escrito a mano, recategorizar un proyecto rompía
+    // un test que no tiene nada que ver con eso.
+    const enDatos = projects.filter((proyecto) => proyecto.category === 'data').length
+    expect(screen.getAllByRole('article')).toHaveLength(enDatos)
   })
 
   it('traduce la sección al cambiar de idioma', () => {
